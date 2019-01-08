@@ -1,1 +1,1 @@
-Welcome to the fulcrum-js wiki!
+[Examples](https://github.com/fulcrumapp/fulcrum-js/wiki/)
